@@ -76,12 +76,12 @@ POST /ecommerce/v1/livros/
 ***
 
 ```
-POST /ecommerce/v1/livros/
+PUT/ecommerce/v1/livros/{ID}
 ```
 
-**Status code**: 201 :)
+**Status code**: 200 :)
 
-**Retorno**: Cria um livro especifico
+**Retorno**: Modifica um livro especifico
 
 ```json
 {
@@ -92,4 +92,19 @@ POST /ecommerce/v1/livros/
     "preco": 20.0
 }
 ```
+***
+
+```
+DELETE /ecommerce/v1/livros/{ID}
+```
+
+**Status code**: 204 :)
+
+**Retorno**: Remove um livro especifico
+
+```json
+NO CONTENT
+```
+
+
 
