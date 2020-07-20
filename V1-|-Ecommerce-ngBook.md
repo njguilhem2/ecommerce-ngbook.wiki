@@ -17,6 +17,8 @@ GET /ecommerce/v1/livros/1
 
 **Retorno**: Retorna algum livro específico
 ```json
+{
+    "data": [
         {
             "id": 1,
             "nome": "nome",
@@ -24,6 +26,8 @@ GET /ecommerce/v1/livros/1
             "descricao": "descricao",
             "preco": 20.0
         }
+    ]
+}
 ```
 
 
