@@ -29,6 +29,8 @@ GET - By ID /ecommerce/v1/livros/1
 }
 ```
 
+***
+
 ```
 GET - ALL /ecommerce/v1/livros/
 ```
@@ -51,6 +53,8 @@ GET - ALL /ecommerce/v1/livros/
 }
 ```
 
+***
+
 ```
 POST /ecommerce/v1/livros/
 ```
@@ -69,5 +73,23 @@ POST /ecommerce/v1/livros/
 }
 ```
 
+***
 
+```
+POST /ecommerce/v1/livros/
+```
+
+**Status code**: 201 :)
+
+**Retorno**: Cria um livro especifico
+
+```json
+{
+    "id": 1,
+    "nome": "nome",
+    "titulo": "titulo",
+    "descricao": "descricao",
+    "preco": 20.0
+}
+```
 
