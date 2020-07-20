@@ -14,6 +14,7 @@
 GET /ecommerce/v1/livros/1
 ```
 **Status code**: 200 :)
+
 **Retorno**: Retorna algum livro específico
 ```json
         {
