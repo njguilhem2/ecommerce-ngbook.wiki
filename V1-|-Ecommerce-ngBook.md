@@ -11,11 +11,32 @@
 
 **Exemplo de Uso**:
 ```
-GET /ecommerce/v1/livros/1
+GET - By ID /ecommerce/v1/livros/1
 ```
 **Status code**: 200 :)
 
 **Retorno**: Retorna algum livro específico
+
+```json
+{
+    "data": {
+        "id": 1,
+        "nome": "nome",
+        "titulo": "titulo",
+        "descricao": "descricao",
+        "preco": 20.0
+    }
+}
+```
+**Exemplo de Uso**:
+```
+GET - ALL /ecommerce/v1/livros/
+```
+
+**Status code**: 200 :)
+
+**Retorno**: Retorna todos os livros
+
 ```json
 {
     "data": [
@@ -29,5 +50,19 @@ GET /ecommerce/v1/livros/1
     ]
 }
 ```
+**Status code**: 201 :)
+
+**Retorno**: Cria um livro especifico
+
+```json
+{
+    "id": 1,
+    "nome": "nome",
+    "titulo": "titulo",
+    "descricao": "descricao",
+    "preco": 20.0
+}
+```
+
 
 
