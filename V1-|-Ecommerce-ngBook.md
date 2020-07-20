@@ -9,7 +9,7 @@
 
 **ENDPOINT**: /ecommerce/v1/livros/
 
-**Exemplo de Uso**:
+**Exemplos de Uso**:
 ```
 GET - By ID /ecommerce/v1/livros/1
 ```
@@ -28,7 +28,7 @@ GET - By ID /ecommerce/v1/livros/1
     }
 }
 ```
-**Exemplo de Uso**:
+
 ```
 GET - ALL /ecommerce/v1/livros/
 ```
@@ -50,6 +50,11 @@ GET - ALL /ecommerce/v1/livros/
     ]
 }
 ```
+
+```
+POST /ecommerce/v1/livros/
+```
+
 **Status code**: 201 :)
 
 **Retorno**: Cria um livro especifico
