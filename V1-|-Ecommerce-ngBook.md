@@ -1,6 +1,6 @@
 # API Ecommerce Livros - V1
  
-**Descricão**: Microsserviço que utiliza os métodos do CRUD para o gerenciamento de livros na ngBook
+**Descricão**: Microsserviço que utiliza os métodos do CRUD para o gerenciamento de livros na ngBook, utilizando Kotlin através do framework do Spring Boot
 
 
 **Versão**: 1.0
